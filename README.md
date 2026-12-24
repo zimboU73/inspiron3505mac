@@ -11,7 +11,7 @@
 
 OpenCore EFI configuration for the Inspiron 15 3505. **Experimental.**
 
-**__Note:__ Generate your own SMBIOS and add serial number and other details to the config.plist. The provided EFI does not include any SMBIOS.**
+**__Note:__ Generate your own SMBIOS and add serial number and other details to the config.plist. The provided EFI does not include any SMBIOS. MacBookPro16,2 must be used for stability.**
 
 This project is heavily work-in-progress and is not liable to receive updates in the future, depending on research and further development.
 <br>
