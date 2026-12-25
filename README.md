@@ -62,8 +62,8 @@ Further investigation is required to determine the cause and resolve the issue.
 
 | Component | Status | Notes | Workarounds |
 |:--|:--|:--|:--|
-| Wi-Fi | ❌ Not working | Work-in-progress | Use BlueTooth Audio
-| Audio | ❌ Not working | Essentially unsupported codec | Use LAN / [HoRNDIS](https://github.com/jwise/horndis) / USB Wifi |
+| Wi-Fi | ❌ Not working | Work-in-progress | Use LAN / [HoRNDIS](https://github.com/jwise/horndis) / USB Wifi |
+| Audio | ❌ Not working | Essentially unsupported codec | Use Bluetooth audio |
 | Sleep / Wake | ❌ Not working | No real sleep, system keeps running. |
 
 
