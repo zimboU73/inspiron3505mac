@@ -62,12 +62,10 @@ Further investigation is required to determine the cause and resolve the issue.
 
 | Component | Status | Notes | Workarounds |
 |:--|:--|:--|:--|
-| Wi-Fi | ❌ Not working | Work-in-progress | Use LAN / [HoRNDIS](https://github.com/jwise/horndis) / USB Wifi |
 | Audio | ❌ Not working | Essentially unsupported codec | Use Bluetooth audio |
 | Sleep / Wake | ❌ Not working | No real sleep, system keeps running. |
 
-#### Note: For more details on unsupported components please read [CS8409.md](https://github.com/zimboU73/inspiron3505mac/blob/main/cs8409.md) and [qca9377.md](https://github.com/zimboU73/inspiron3505mac/blob/main/qca9377.md).
-
+#### Note: For more details on unsupported components please read [CS8409.md](https://github.com/zimboU73/inspiron3505mac/blob/main/cs8409.md).
 
 <br>
 
